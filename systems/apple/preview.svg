@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="352" viewBox="0 0 640 352" role="img" aria-label="Apple HIG grouped settings">
+<title>Apple HIG grouped settings</title>
+<rect width="640" height="352" fill="#e9eaf2"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171a21">
+<text x="66" y="71" font-size="46" font-weight="700" fill="#131315" text-anchor="start">Settings</text>
+<rect x="61" y="98" width="518" height="218" rx="24" fill="white" stroke="none"/>
+<g transform="translate(0 0)">
+
+<rect x="83" y="114" width="41" height="41" rx="11" fill="#f78c10" stroke="none"/>
+<path d="M88 132l6 0 7-1 -5 -10 4 0 9 10 7 1q6 2 0 5l-7 0-9 11h-4l5-11h-7l-4 3h-2z" fill="white"/>
+<text x="144" y="143" font-size="25" font-weight="400" fill="#202331" text-anchor="start">Airplane Mode</text>
+<rect x="482" y="115" width="71" height="40" rx="20" fill="#34c759" stroke="none"/><circle cx="533" cy="135" r="17.3" fill="#fff"/>
+</g>
+<g transform="translate(0 72)">
+<rect x="145" y="98" width="434" height="1.5" rx="0" fill="#dedfe4" stroke="none"/>
+<rect x="83" y="114" width="41" height="41" rx="11" fill="#007aff" stroke="none"/>
+<path d="M90 129 Q104 117 117 129 M94 134Q104 125 113 134 M98 139Q104 134 109 139 M103 144h1" stroke="white" fill="none" stroke-width="3.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144" y="143" font-size="25" font-weight="400" fill="#202331" text-anchor="start">Wi-Fi</text>
+<text x="525" y="143" font-size="23" font-weight="400" fill="#757580" text-anchor="end">Studio</text><path d="M542 127l7 8-7 8" stroke="#b5b5be" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(0 144)">
+<rect x="145" y="98" width="434" height="1.5" rx="0" fill="#dedfe4" stroke="none"/>
+<rect x="83" y="114" width="41" height="41" rx="11" fill="#007aff" stroke="none"/>
+<path d="M96 126l15 16-8 7v-29l8 7-15 16" stroke="white" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="144" y="143" font-size="25" font-weight="400" fill="#202331" text-anchor="start">Bluetooth</text>
+<text x="525" y="143" font-size="23" font-weight="400" fill="#757580" text-anchor="end">On</text><path d="M542 127l7 8-7 8" stroke="#b5b5be" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g></svg>

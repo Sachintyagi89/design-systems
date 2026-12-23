@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="352" viewBox="0 0 640 352" role="img" aria-label="Ant Design orders table">
+<title>Ant Design orders table</title>
+<rect width="640" height="352" fill="#e8effe"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171a21">
+
+<rect x="25" y="30" width="590" height="357" rx="13" fill="#fff" stroke="none"/>
+<text x="51" y="83" font-size="30" font-weight="600" fill="#131722" text-anchor="start">Orders</text>
+<rect x="51" y="108" width="205" height="46" rx="7" fill="white" stroke="#cdd2da"/><text x="67" y="139" font-size="19" font-weight="400" fill="#6b7281" text-anchor="start">Customer</text>
+<rect x="267" y="108" width="176" height="46" rx="7" fill="white" stroke="#cdd2da"/><text x="283" y="139" font-size="19" font-weight="400" fill="#616c7b" text-anchor="start">Status</text><path d="M406 128l7 7 7-7" stroke="#7b8190" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="455" y="108" width="132" height="46" rx="7" fill="#1677ff" stroke="none"/><text x="521" y="139" font-size="20" font-weight="500" fill="white" text-anchor="middle">Search</text>
+<rect x="51" y="178" width="536" height="49" rx="6" fill="#f6f7f9" stroke="none"/><text x="68" y="210" font-size="18" font-weight="600" fill="#202331" text-anchor="start">Order</text><text x="231" y="210" font-size="18" font-weight="600" fill="#202331" text-anchor="start">Status</text><text x="570" y="210" font-size="18" font-weight="600" fill="#1e202b" text-anchor="end">Total</text>
+<g transform="translate(0 0)"><text x="68" y="265" font-size="20" font-weight="400" fill="#1668d6" text-anchor="start">#1032</text><rect x="231" y="241" width="62" height="32" rx="5" fill="#f6ffed" stroke="#b7eb8f"/><text x="243" y="263" font-size="18" font-weight="400" fill="#317409" text-anchor="start">Paid</text><text x="570" y="265" font-size="20" font-weight="400" fill="#131722" text-anchor="end">$249.00</text><rect x="51" y="285" width="536" height="1" rx="0" fill="#e3e7ef" stroke="none"/></g>
+<g transform="translate(0 60)"><text x="68" y="265" font-size="20" font-weight="400" fill="#1668d6" text-anchor="start">#1031</text><rect x="231" y="241" width="94" height="32" rx="5" fill="#fff7e6" stroke="#ffd591"/><text x="243" y="263" font-size="18" font-weight="400" fill="#984600" text-anchor="start">Pending</text><text x="570" y="265" font-size="20" font-weight="400" fill="#131722" text-anchor="end">$129.00</text><rect x="51" y="285" width="536" height="1" rx="0" fill="#e3e7ef" stroke="none"/></g>
+</g></svg>

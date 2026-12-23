@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="352" viewBox="0 0 640 352" role="img" aria-label="Material 3 inbox and floating action">
+<title>Material 3 inbox and floating action</title>
+<rect width="640" height="352" fill="#ede7fa"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#171a21">
+
+<rect x="35" y="30" width="570" height="364" rx="32" fill="#fdf8ff" stroke="none"/>
+<rect x="59" y="52" width="522" height="63" rx="32" fill="#eee9f4" stroke="none"/>
+<path d="M85 76h23m-23 8h23m-23 8h23" stroke="#48444f" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="135" y="92" font-size="23" font-weight="400" fill="#585664" text-anchor="start">Search mail</text>
+<circle cx="547" cy="83" r="22" fill="#67439b"/><text x="547" y="91" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">A</text>
+<text x="72" y="153" font-size="20" font-weight="500" fill="#57525f" text-anchor="start">Inbox</text>
+<rect x="55" y="170" width="530" height="82" rx="24" fill="#e9ddfc" stroke="none"/>
+<g transform="translate(0 0)">
+<circle cx="106" cy="211" r="27" fill="#cddef8"/><text x="106" y="219" font-size="23" font-weight="500" fill="#392c49" text-anchor="middle">S</text><text x="153" y="206" font-size="22" font-weight="700" fill="#202331" text-anchor="start">Studio team</text><text x="153" y="233" font-size="20" font-weight="400" fill="#202331" text-anchor="start">Design review</text>
+<text x="543" y="206" font-size="18" font-weight="500" fill="#63537e" text-anchor="end">9:41</text></g>
+<g transform="translate(0 90)">
+<circle cx="106" cy="211" r="27" fill="#fed9cf"/><text x="106" y="219" font-size="23" font-weight="500" fill="#392c49" text-anchor="middle">M</text><text x="153" y="206" font-size="22" font-weight="700" fill="#202331" text-anchor="start">Maya Chen</text><text x="153" y="233" font-size="20" font-weight="400" fill="#202331" text-anchor="start">Weekly recap</text>
+</g>
+<rect x="382" y="268" width="191" height="63" rx="19" fill="#d8c5f4" stroke="none"/>
+<path d="M406 309l2-8 16-16 6 6-16 16-8 2m14-20 6 6" stroke="#392559" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="446" y="307" font-size="22" font-weight="500" fill="#35204c" text-anchor="start">Compose</text>
+</g></svg>
