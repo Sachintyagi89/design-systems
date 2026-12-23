@@ -1,21 +1,28 @@
 # Six design systems for Codex and Claude
 
-Choose a design language and use it in the project you’re building. Each guide fits in a single Markdown file. No installation, account or API key required to read it.
+**[Open the design system picker →](https://sachintyagi89.github.io/design-systems/)**
 
-> Use https://github.com/Sachintyagi89/design-systems and choose **Carbon**. Build a service dashboard with a traffic chart, a status table and a time filter. Use the existing stack.
+Select one preview, describe your project and click **Copy prompt**. Paste it into Codex or Claude. Choose **Full guide** if your assistant can’t open URLs. No install or GitHub login is needed. Your project description stays in the browser until you copy it.
 
-Replace Carbon and the task with your choice. If the user links this repo without naming a system, offer the six choices below. Read **only the selected** `systems/<key>/DESIGN.md` before implementing. If there is no task yet, ask what to build.
+Or paste the repo link directly into an assistant with web access.
+
+```text
+Use https://github.com/Sachintyagi89/design-systems and choose Carbon.
+Build a service dashboard with a traffic chart, a status table and a time filter.
+```
+
+Replace Carbon and the task with your choice. Click a preview to start with that system.
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="systems/apple/DESIGN.md"><img src="systems/apple/preview.svg" alt="Apple HIG example" width="100%"><br><strong>Apple HIG</strong></a><br>Settings, navigation and native apps<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/apple/DESIGN.md">Raw guide</a></td>
-<td width="33%" valign="top"><a href="systems/material/DESIGN.md"><img src="systems/material/preview.svg" alt="Material 3 example" width="100%"><br><strong>Material 3</strong></a><br>Adaptive layouts and mobile apps<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/material/DESIGN.md">Raw guide</a></td>
-<td width="33%" valign="top"><a href="systems/fluent/DESIGN.md"><img src="systems/fluent/preview.svg" alt="Fluent 2 example" width="100%"><br><strong>Fluent 2</strong></a><br>Files, toolbars and productivity apps<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/fluent/DESIGN.md">Raw guide</a></td>
+<td width="33%" valign="top"><a href="https://sachintyagi89.github.io/design-systems/#apple"><img src="systems/apple/preview.svg" alt="Apple HIG example" width="100%"><br><strong>Apple HIG</strong></a><br>Settings, navigation and native apps<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/apple/DESIGN.md">Raw guide</a></td>
+<td width="33%" valign="top"><a href="https://sachintyagi89.github.io/design-systems/#material"><img src="systems/material/preview.svg" alt="Material 3 example" width="100%"><br><strong>Material 3</strong></a><br>Adaptive layouts and mobile apps<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/material/DESIGN.md">Raw guide</a></td>
+<td width="33%" valign="top"><a href="https://sachintyagi89.github.io/design-systems/#fluent"><img src="systems/fluent/preview.svg" alt="Fluent 2 example" width="100%"><br><strong>Fluent 2</strong></a><br>Files, toolbars and productivity apps<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/fluent/DESIGN.md">Raw guide</a></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="systems/carbon/DESIGN.md"><img src="systems/carbon/preview.svg" alt="Carbon example" width="100%"><br><strong>Carbon</strong></a><br>Data tables and monitoring dashboards<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/carbon/DESIGN.md">Raw guide</a></td>
-<td width="33%" valign="top"><a href="systems/atlassian/DESIGN.md"><img src="systems/atlassian/preview.svg" alt="Atlassian example" width="100%"><br><strong>Atlassian</strong></a><br>Project boards and team workflows<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/atlassian/DESIGN.md">Raw guide</a></td>
-<td width="33%" valign="top"><a href="systems/ant/DESIGN.md"><img src="systems/ant/preview.svg" alt="Ant Design example" width="100%"><br><strong>Ant Design</strong></a><br>Admin panels and complex forms<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/ant/DESIGN.md">Raw guide</a></td>
+<td width="33%" valign="top"><a href="https://sachintyagi89.github.io/design-systems/#carbon"><img src="systems/carbon/preview.svg" alt="Carbon example" width="100%"><br><strong>Carbon</strong></a><br>Data tables and monitoring dashboards<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/carbon/DESIGN.md">Raw guide</a></td>
+<td width="33%" valign="top"><a href="https://sachintyagi89.github.io/design-systems/#atlassian"><img src="systems/atlassian/preview.svg" alt="Atlassian example" width="100%"><br><strong>Atlassian</strong></a><br>Project boards and team workflows<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/atlassian/DESIGN.md">Raw guide</a></td>
+<td width="33%" valign="top"><a href="https://sachintyagi89.github.io/design-systems/#ant"><img src="systems/ant/preview.svg" alt="Ant Design example" width="100%"><br><strong>Ant Design</strong></a><br>Admin panels and complex forms<br><a href="https://raw.githubusercontent.com/Sachintyagi89/design-systems/main/systems/ant/DESIGN.md">Raw guide</a></td>
 </tr>
 </table>
 
@@ -29,6 +36,10 @@ Build a responsive inbox. Keep the selected message open when the window changes
 ```
 
 If your assistant cannot fetch links, paste the guide text. If you already use skills, the repository root also contains an optional [SKILL.md](SKILL.md) for [Codex](https://developers.openai.com/codex/skills/) and [Claude Code](https://code.claude.com/docs/en/skills).
+
+## For coding assistants
+
+If the user links this repo without naming a system, offer the six choices above in one question. Read only the selected `systems/<key>/DESIGN.md` from the table below. If the task is missing, ask what to build. Apply the guide to the target project, keeping its existing stack and behavior.
 
 ## Sources and scope
 
