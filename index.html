@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design systems for Codex and Claude</title>
+  <meta name="description" content="Pick one of six design systems, describe your screen and copy the prompt. Each guide works on its own.">
+  <link rel="stylesheet" href="picker.css">
+  <script src="picker.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M2 9l14-7 14 7-14 7z" fill="#1e252c"/><path d="M2 15.8l14 7 14-7M2 22.5l14 7 14-7" stroke="#1e252c" stroke-width="3.4" stroke-linejoin="round"/></svg>Design systems</div>
+    <a href="https://github.com/Sachintyagi89/design-systems">View on GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <h1>Pick a design system</h1>
+    <p class="lead">Choose a look, describe what you’re building and copy a prompt for Codex or Claude.</p>
+    <section aria-label="Design systems" class="grid">
+      <a class="card" id="pick-apple" href="#apple" data-key="apple" data-example="Build a responsive notification settings screen with per-channel preferences." aria-haspopup="dialog">
+        <img width="640" height="352" src="systems/apple/preview.svg" alt="">
+        <div class="desc"><div class="by">Apple</div><h2>Apple HIG</h2>
+          <p>Settings, navigation and native apps</p><span class="arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="card" id="pick-material" href="#material" data-key="material" data-example="Build an inbox that opens messages in a second pane on wider screens." aria-haspopup="dialog">
+        <img width="640" height="352" src="systems/material/preview.svg" alt="">
+        <div class="desc"><div class="by">Google</div><h2>Material 3</h2>
+          <p>Adaptive layouts and mobile apps</p><span class="arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="card" id="pick-fluent" href="#fluent" data-key="fluent" data-example="Build a file browser with a command bar, filters and a details panel." aria-haspopup="dialog">
+        <img width="640" height="352" src="systems/fluent/preview.svg" alt="">
+        <div class="desc"><div class="by">Microsoft</div><h2>Fluent 2</h2>
+          <p>Files, toolbars and productivity apps</p><span class="arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="card" id="pick-carbon" href="#carbon" data-key="carbon" data-example="Build a service dashboard with a traffic chart, status table and time filter." aria-haspopup="dialog">
+        <img width="640" height="352" src="systems/carbon/preview.svg" alt="">
+        <div class="desc"><div class="by">IBM</div><h2>Carbon</h2>
+          <p>Data tables and monitoring dashboards</p><span class="arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="card" id="pick-atlassian" href="#atlassian" data-key="atlassian" data-example="Build a sprint board with filters and a keyboard-accessible issue editor." aria-haspopup="dialog">
+        <img width="640" height="352" src="systems/atlassian/preview.svg" alt="">
+        <div class="desc"><div class="by">Atlassian</div><h2>Atlassian</h2>
+          <p>Project boards and team workflows</p><span class="arrow" aria-hidden="true">↗</span></div>
+      </a>
+      <a class="card" id="pick-ant" href="#ant" data-key="ant" data-example="Build a filterable orders table with pagination and an edit drawer." aria-haspopup="dialog">
+        <img width="640" height="352" src="systems/ant/preview.svg" alt="">
+        <div class="desc"><div class="by">Ant Group</div><h2>Ant Design</h2>
+          <p>Admin panels and complex forms</p><span class="arrow" aria-hidden="true">↗</span></div>
+      </a>
+    </section>
+    <noscript>Use the <a href="https://github.com/Sachintyagi89/design-systems">six Markdown guides on GitHub</a> with JavaScript disabled.</noscript>
+  </main>
+  <footer>Independent examples based on public design guidelines. Each guide links to the original sources.</footer>
+  <dialog aria-labelledby="name">
+    <div class="inside">
+      <div class="top"><h2 id="name"></h2><button id="close" aria-label="Close" type="button">×</button></div>
+      <img id="preview" width="640" height="352" alt="">
+      <div class="row"><label for="task">What are you building?</label><button type="button" id="example" class="link">Use example</button></div>
+      <textarea id="task" rows="3"></textarea>
+      <fieldset><legend>Include in the prompt</legend>
+        <label><input type="radio" name="mode" value="link" checked>Guide link</label>
+        <label><input type="radio" name="mode" value="full">Full guide</label>
+      </fieldset>
+      <p id="hint"></p>
+      <button id="copy" type="button">Copy prompt</button>
+      <p id="status" role="status"></p>
+      <textarea id="manual" aria-label="Prompt to copy manually" readonly hidden rows="4"></textarea>
+      <div class="row"><a id="guide" target="_blank" rel="noopener">Read guide ↗</a><button type="button" id="url" class="link">Copy raw link</button></div>
+    </div>
+  </dialog>
+</body>
+</html>
